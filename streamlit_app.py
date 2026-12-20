@@ -13,6 +13,7 @@ from app_pages.command_center import render_command_center
 from app_pages.fitness_and_diet import render_fitness_and_diet
 from app_pages.faith_and_reading import render_faith_and_reading
 from app_pages.library import render_library
+from app_pages.field_manuals import render_field_manuals
 from app_pages.admin_console import render_admin_console
 
 inject_theme()
@@ -64,6 +65,7 @@ pages = [
     st.Page(render_fitness_and_diet, title="Fitness & Diet", icon="🏋️", url_path="fitness-and-diet"),
     st.Page(render_faith_and_reading, title="Faith & Reading", icon="✝️", url_path="faith-and-reading"),
     st.Page(render_library, title="Library", icon="📚", url_path="library"),
+    st.Page(render_field_manuals, title="Field Manuals", icon="🗂️", url_path="field-manuals"),
 ]
 
 if st.session_state.hub_is_admin:
