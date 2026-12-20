@@ -10,6 +10,7 @@ st.set_page_config(
 from ui_kit import inject_theme
 from data_store import record_login
 from app_pages.command_center import render_command_center
+from app_pages.fitness_and_diet import render_fitness_and_diet
 from app_pages.admin_console import render_admin_console
 
 inject_theme()
@@ -58,6 +59,7 @@ with top_r:
 
 pages = [
     st.Page(render_command_center, title="Command Center", icon="🧭", url_path="command-center", default=True),
+    st.Page(render_fitness_and_diet, title="Fitness & Diet", icon="🏋️", url_path="fitness-and-diet"),
 ]
 
 if st.session_state.hub_is_admin:
